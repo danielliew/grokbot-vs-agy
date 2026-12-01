@@ -1,0 +1,7 @@
+{
+  "id": "t1_contract",
+  "title": "Contract validator edges",
+  "fixture_public": "pass",
+  "fixture_hidden": "fail",
+  "editable": ["contract.py"]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "t4_refactor",
+  "title": "Config propagation and RNG isolation",
+  "fixture_public": "pass",
+  "fixture_hidden": "fail",
+  "editable": ["mini/train.py", "mini/cli.py"],
+  "forbid_defs": [
+    {"file": "mini/train.py", "def": "_expand_notes"},
+    {"file": "mini/cli.py", "def": "_pad_or_trim"}
+  ],
+  "require_text": [
+    {"file": "mini/train.py", "text": "upsample_values"},
+    {"file": "mini/cli.py", "text": "align_frames"}
+  ]
+}

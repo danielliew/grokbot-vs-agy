@@ -1,0 +1,7 @@
+{
+  "id": "t2_delay",
+  "title": "Delay flatten and prompt targets",
+  "fixture_public": "pass",
+  "fixture_hidden": "fail",
+  "editable": ["codec_delay.py"]
+}

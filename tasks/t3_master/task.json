@@ -1,0 +1,7 @@
+{
+  "id": "t3_master",
+  "title": "Stem pocket and master",
+  "fixture_public": "pass",
+  "fixture_hidden": "fail",
+  "editable": ["master.py"]
+}

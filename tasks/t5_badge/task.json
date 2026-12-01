@@ -1,0 +1,7 @@
+{
+  "id": "t5_badge",
+  "title": "Badge prefix bug",
+  "fixture_public": "pass",
+  "fixture_hidden": "fail",
+  "editable": ["badge/digits.py", "badge/api.py"]
+}
